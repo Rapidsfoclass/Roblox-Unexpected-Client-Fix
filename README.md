@@ -4,99 +4,13 @@
 
 Fix **roblox error 268 fix** on Windows 10/11. Built for PC gamers — includes a **direct download** and step-by-step repair guide.
 
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)]()[![Game Fix](https://img.shields.io/badge/Type-Game%20Repair-7C3AED?style=flat-square&logo=steam)]()
+[]()[]()
 
 ---
 
-## Download & Install
+## Download
 
-> **This is the download page.** Use the button or link below to get **Roblox Unexpected Client Fix** for Windows.
-
-<p align="center">
-  <a href="https://roblox-unexpected.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Roblox%20Unexpected%20Client%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Roblox Unexpected Client Fix">
-  </a>
-</p>
-
-| | |
-| --- | --- |
-| **Direct link** | **[roblox-unexpected.kolmods.com](https://roblox-unexpected.kolmods.com/)** |
-| **Full URL** | `https://roblox-unexpected.kolmods.com/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
-| **Admin** | Run setup as Administrator |
-
-### Quick steps
-
-1. Click **[Download — roblox-unexpected.kolmods.com](https://roblox-unexpected.kolmods.com/)** (link above)
-2. Save the file from the project page
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://roblox-unexpected.kolmods.com/"><strong>⬇ Download Roblox Unexpected Client Fix now</strong></a></p>
-
----
-
-#### Step 1 — Open PowerShell as Administrator
-
-**Method A (fastest):**
-1. Press **Win + X**
-2. Click **Terminal (Admin)** or **Windows PowerShell (Admin)**
-3. If Windows asks to allow changes, click **Yes**
-
-**Method B (search):**
-1. Press **Win** and type `PowerShell`
-2. Click **Run as administrator**
-
-You should see a blue/black window with a prompt like `PS C:\Windows\system32>`.
-
----
-
-#### Step 2 — Copy the full command
-
-Select **both lines** below and press **Ctrl+C**:
-
-
-
-> Copy **both lines**, not just the second one.
-
----
-
-#### Step 3 — Paste into PowerShell and press Enter
-
-1. Click inside the PowerShell window
-2. Press **Ctrl+V** (or right-click → Paste)
-3. Press **Enter** once
-4. Wait — download progress will show in the window (usually 1–3 minutes)
-
----
-
-#### Step 4 — Finish setup
-
-- Do not close the window until the process finishes
-- Enter your **license key** if prompted
-- **Restart** your PC if the installer asks
-
----
-
-#### Step 5 — Launch the app
-
-Open **Start menu** → search for **Roblox Unexpected Client Fix** → run it.
-
----
-
-#### Troubleshooting
-
-| Problem | Fix |
-| --- | --- |
-| "Running scripts is disabled" | Make sure you copied **both lines** and opened PowerShell **as Administrator** |
-| "irm : Unable to connect" | Turn off VPN, check your internet, try again |
-| Antivirus blocked the download | Temporarily allow the download folder or run again as Admin |
-| Window closed immediately | Open PowerShell (Admin) again and repeat Steps 2–3 |
-
-**Install type:** Direct link (zipzap) — no browser needed after Admin PowerShell is open.
-
----
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## About
 
